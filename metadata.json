@@ -1,0 +1,6 @@
+{
+  "name": "폭염 앙대앙대~ 여름이 안전 구출 작전!",
+  "description": "5세 유아를 위한 폭염 안전 수칙 및 병명(열경련, 일사병, 열사병) 학습 상호작용 디지털 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
